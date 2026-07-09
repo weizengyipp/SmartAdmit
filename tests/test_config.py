@@ -18,51 +18,44 @@ class TestConfig(unittest.TestCase):
         self.assertEqual(Config.SEARCH_CACHE_TTL, 3600)
         self.assertEqual(Config.MAX_SEARCH_RESULTS, 10)
     
-    def test_validate_with_all_valid_config(self):
-        Config.ZHIPUAI_API_KEY = "test_key"
-        Config.ZHIPUAI_API_BASE = "https://open.bigmodel.cn/api/paas/v4"
-        Config.ZHIPUAI_MODEL = "glm-4"
-        Config.LOG_LEVEL = "INFO"
-        Config.SEARCH_CACHE_TTL = 3600
-        Config.MAX_SEARCH_RESULTS = 10
+    @patch.object(Config, 'get_api_key', return_value="test_key")
+    def test_validate_with_all_valid_config(self, mock_api_key):
         try:
             Config.validate()
         except ValueError:
             self.fail("Config.validate() raised ValueError unexpectedly")
     
-    def test_validate_missing_api_key(self):
-        Config.ZHIPUAI_API_KEY = ""
+    @patch.object(Config, 'get_api_key', return_value="")
+    def test_validate_missing_api_key(self, mock_api_key):
         with self.assertRaises(ValueError):
             Config.validate()
     
-    def test_validate_invalid_log_level(self):
-        Config.ZHIPUAI_API_KEY = "test_key"
-        Config.LOG_LEVEL = "INVALID"
+    @patch.object(Config, 'get_api_key', return_value="test_key")
+    @patch.object(Config, 'LOG_LEVEL', "INVALID")
+    def test_validate_invalid_log_level(self, mock_api_key):
         with self.assertRaises(ValueError):
             Config.validate()
     
-    def test_validate_invalid_cache_ttl(self):
-        Config.ZHIPUAI_API_KEY = "test_key"
-        Config.SEARCH_CACHE_TTL = -1
+    @patch.object(Config, 'get_api_key', return_value="test_key")
+    @patch.object(Config, 'SEARCH_CACHE_TTL', -1)
+    def test_validate_invalid_cache_ttl(self, mock_api_key):
         with self.assertRaises(ValueError):
             Config.validate()
     
-    def test_validate_invalid_max_results(self):
-        Config.ZHIPUAI_API_KEY = "test_key"
-        Config.MAX_SEARCH_RESULTS = 0
+    @patch.object(Config, 'get_api_key', return_value="test_key")
+    @patch.object(Config, 'MAX_SEARCH_RESULTS', 0)
+    def test_validate_invalid_max_results(self, mock_api_key):
         with self.assertRaises(ValueError):
             Config.validate()
     
-    def test_validate_valid_log_levels(self):
-        Config.ZHIPUAI_API_KEY = "test_key"
-        Config.SEARCH_CACHE_TTL = 3600
-        Config.MAX_SEARCH_RESULTS = 10
+    @patch.object(Config, 'get_api_key', return_value="test_key")
+    def test_validate_valid_log_levels(self, mock_api_key):
         for level in ["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]:
-            Config.LOG_LEVEL = level
-            try:
-                Config.validate()
-            except ValueError:
-                self.fail(f"Config.validate() raised ValueError for valid log level: {level}")
+            with patch.object(Config, 'LOG_LEVEL', level):
+                try:
+                    Config.validate()
+                except ValueError:
+                    self.fail(f"Config.validate() raised ValueError for valid log level: {level}")
 
 if __name__ == "__main__":
     unittest.main()

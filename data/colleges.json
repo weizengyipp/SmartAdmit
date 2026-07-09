@@ -1,0 +1,1270 @@
+{
+  "colleges": [
+    {
+      "id": "C0001",
+      "name": "北京大学",
+      "short_name": "北大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 1,
+      "strong_majors": [
+        {"name": "物理学", "discipline_rating": "A+"},
+        {"name": "计算机科学与技术", "discipline_rating": "A+"},
+        {"name": "经济学", "discipline_rating": "A+"},
+        {"name": "法学", "discipline_rating": "A+"},
+        {"name": "中国语言文学", "discipline_rating": "A+"}
+      ],
+      "description": "中国顶尖综合性研究型大学，创建于1898年，是中国近代高等教育的奠基者之一。",
+      "highlights": ["科研实力雄厚", "师资力量顶尖", "校友资源丰富", "国际化程度高"],
+      "employment": {
+        "employment_rate": "98%",
+        "main_sectors": ["互联网", "金融", "科研机构", "政府机关"],
+        "average_salary": "很高",
+        "further_study_rate": "60%"
+      },
+      "warnings": ["学习压力较大", "内卷现象相对明显", "学费较高", "北京生活成本高"]
+    },
+    {
+      "id": "C0002",
+      "name": "清华大学",
+      "short_name": "清华",
+      "type": "理工类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 2,
+      "strong_majors": [
+        {"name": "计算机科学与技术", "discipline_rating": "A+"},
+        {"name": "电气工程", "discipline_rating": "A+"},
+        {"name": "机械工程", "discipline_rating": "A+"},
+        {"name": "土木工程", "discipline_rating": "A+"},
+        {"name": "环境科学与工程", "discipline_rating": "A+"}
+      ],
+      "description": "中国顶尖理工科大学，创建于1911年，在工程技术领域享有盛誉。",
+      "highlights": ["工程技术顶尖", "创新创业氛围浓厚", "国际交流广泛"],
+      "employment": {
+        "employment_rate": "98%",
+        "main_sectors": ["互联网", "制造业", "科研机构", "金融"],
+        "average_salary": "很高",
+        "further_study_rate": "58%"
+      },
+      "warnings": ["学业压力极大", "竞争激烈", "北京生活成本高"]
+    },
+    {
+      "id": "C0003",
+      "name": "复旦大学",
+      "short_name": "复旦",
+      "type": "综合类",
+      "level": "本科",
+      "city": "上海",
+      "province": "上海",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 3,
+      "strong_majors": [
+        {"name": "哲学", "discipline_rating": "A+"},
+        {"name": "理论经济学", "discipline_rating": "A+"},
+        {"name": "新闻传播学", "discipline_rating": "A+"},
+        {"name": "数学", "discipline_rating": "A+"},
+        {"name": "物理学", "discipline_rating": "A"}
+      ],
+      "description": "华东地区顶尖综合性大学，创建于1905年，人文社科实力雄厚。",
+      "highlights": ["人文社科顶尖", "国际化程度高", "上海区位优势"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["金融", "互联网", "政府机关", "科研机构"],
+        "average_salary": "很高",
+        "further_study_rate": "55%"
+      },
+      "warnings": ["上海生活成本高", "校区分散", "部分专业就业对口率一般"]
+    },
+    {
+      "id": "C0004",
+      "name": "上海交通大学",
+      "short_name": "上交",
+      "type": "综合类",
+      "level": "本科",
+      "city": "上海",
+      "province": "上海",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 4,
+      "strong_majors": [
+        {"name": "船舶与海洋工程", "discipline_rating": "A+"},
+        {"name": "机械工程", "discipline_rating": "A+"},
+        {"name": "生物医学工程", "discipline_rating": "A+"},
+        {"name": "临床医学", "discipline_rating": "A+"},
+        {"name": "电气工程", "discipline_rating": "A"}
+      ],
+      "description": "华东地区顶尖理工科大学，创建于1896年，工科和医学实力强劲。",
+      "highlights": ["工科实力雄厚", "医学水平顶尖", "上海就业机会多"],
+      "employment": {
+        "employment_rate": "98%",
+        "main_sectors": ["互联网", "制造业", "医疗", "金融"],
+        "average_salary": "很高",
+        "further_study_rate": "52%"
+      },
+      "warnings": ["学业压力大", "上海生活成本高", "部分专业竞争激烈"]
+    },
+    {
+      "id": "C0005",
+      "name": "浙江大学",
+      "short_name": "浙大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "杭州",
+      "province": "浙江",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 5,
+      "strong_majors": [
+        {"name": "计算机科学与技术", "discipline_rating": "A+"},
+        {"name": "软件工程", "discipline_rating": "A+"},
+        {"name": "光学工程", "discipline_rating": "A+"},
+        {"name": "农业工程", "discipline_rating": "A+"},
+        {"name": "临床医学", "discipline_rating": "A"}
+      ],
+      "description": "浙江省顶尖综合性大学，创建于1897年，学科门类齐全。",
+      "highlights": ["学科门类齐全", "科研实力强劲", "杭州互联网氛围好"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["互联网", "制造业", "金融", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "50%"
+      },
+      "warnings": ["校区分散", "部分专业转专业难度大", "杭州房价较高"]
+    },
+    {
+      "id": "C0006",
+      "name": "南京大学",
+      "short_name": "南大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "南京",
+      "province": "江苏",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 6,
+      "strong_majors": [
+        {"name": "天文学", "discipline_rating": "A+"},
+        {"name": "地质学", "discipline_rating": "A+"},
+        {"name": "图书情报与档案管理", "discipline_rating": "A+"},
+        {"name": "物理学", "discipline_rating": "A"},
+        {"name": "计算机科学与技术", "discipline_rating": "A"}
+      ],
+      "description": "江苏省顶尖综合性大学，创建于1902年，基础学科实力雄厚。",
+      "highlights": ["基础学科顶尖", "学术氛围浓厚", "南京生活成本适中"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["科研机构", "教育", "互联网", "金融"],
+        "average_salary": "很高",
+        "further_study_rate": "55%"
+      },
+      "warnings": ["部分专业就业导向较弱", "地理位置不如北上广深"]
+    },
+    {
+      "id": "C0007",
+      "name": "中国科学技术大学",
+      "short_name": "中科大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "合肥",
+      "province": "安徽",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 7,
+      "strong_majors": [
+        {"name": "物理学", "discipline_rating": "A+"},
+        {"name": "化学", "discipline_rating": "A+"},
+        {"name": "天文学", "discipline_rating": "A+"},
+        {"name": "地球物理学", "discipline_rating": "A+"},
+        {"name": "科学技术史", "discipline_rating": "A+"}
+      ],
+      "description": "中国顶尖理工科大学，创建于1958年，科研实力举世瞩目。",
+      "highlights": ["科研实力顶尖", "出国率高", "学术氛围纯粹"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["科研机构", "互联网", "教育", "金融"],
+        "average_salary": "很高",
+        "further_study_rate": "65%"
+      },
+      "warnings": ["地理位置较偏", "人文氛围较弱", "部分专业就业面窄"]
+    },
+    {
+      "id": "C0008",
+      "name": "哈尔滨工业大学",
+      "short_name": "哈工大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "哈尔滨",
+      "province": "黑龙江",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 8,
+      "strong_majors": [
+        {"name": "机械工程", "discipline_rating": "A+"},
+        {"name": "控制科学与工程", "discipline_rating": "A+"},
+        {"name": "土木工程", "discipline_rating": "A+"},
+        {"name": "环境科学与工程", "discipline_rating": "A+"},
+        {"name": "材料科学与工程", "discipline_rating": "A"}
+      ],
+      "description": "东北地区顶尖理工科大学，创建于1920年，工科实力强劲。",
+      "highlights": ["工科实力雄厚", "国防背景深厚", "学风严谨"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["制造业", "科研机构", "互联网", "军工"],
+        "average_salary": "较高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["地理位置较偏", "气候寒冷", "南方就业认可度略低"]
+    },
+    {
+      "id": "C0009",
+      "name": "西安交通大学",
+      "short_name": "西安交大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "西安",
+      "province": "陕西",
+      "tags": ["双一流", "985", "211", "C9"],
+      "rank": 9,
+      "strong_majors": [
+        {"name": "电气工程", "discipline_rating": "A+"},
+        {"name": "动力工程及工程热物理", "discipline_rating": "A+"},
+        {"name": "管理科学与工程", "discipline_rating": "A+"},
+        {"name": "机械工程", "discipline_rating": "A"},
+        {"name": "工商管理", "discipline_rating": "A"}
+      ],
+      "description": "西北地区顶尖综合性大学，创建于1896年，工科和管理学科实力强劲。",
+      "highlights": ["工科实力雄厚", "管理学顶尖", "西部区位优势"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["制造业", "金融", "互联网", "能源"],
+        "average_salary": "较高",
+        "further_study_rate": "48%"
+      },
+      "warnings": ["地理位置较偏", "南方就业认可度略低", "西安空气质量一般"]
+    },
+    {
+      "id": "C0010",
+      "name": "中国人民大学",
+      "short_name": "人大",
+      "type": "文科类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211"],
+      "rank": 10,
+      "strong_majors": [
+        {"name": "理论经济学", "discipline_rating": "A+"},
+        {"name": "应用经济学", "discipline_rating": "A+"},
+        {"name": "法学", "discipline_rating": "A+"},
+        {"name": "社会学", "discipline_rating": "A+"},
+        {"name": "新闻传播学", "discipline_rating": "A+"}
+      ],
+      "description": "中国顶尖人文社科大学，创建于1937年，财经政法实力雄厚。",
+      "highlights": ["人文社科顶尖", "校友资源丰富", "北京区位优势"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["金融", "政府机关", "媒体", "咨询"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["理工科实力较弱", "北京生活成本高", "部分专业竞争激烈"]
+    },
+    {
+      "id": "C0011",
+      "name": "北京航空航天大学",
+      "short_name": "北航",
+      "type": "理工类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211"],
+      "rank": 11,
+      "strong_majors": [
+        {"name": "航空宇航科学与技术", "discipline_rating": "A+"},
+        {"name": "仪器科学与技术", "discipline_rating": "A+"},
+        {"name": "材料科学与工程", "discipline_rating": "A"},
+        {"name": "计算机科学与技术", "discipline_rating": "A"},
+        {"name": "控制科学与工程", "discipline_rating": "A"}
+      ],
+      "description": "中国顶尖航空航天大学，创建于1952年，国防科技实力雄厚。",
+      "highlights": ["航空航天顶尖", "国防背景", "北京区位优势"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["航空航天", "互联网", "军工", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "50%"
+      },
+      "warnings": ["学科偏窄", "部分专业涉密", "北京生活成本高"]
+    },
+    {
+      "id": "C0012",
+      "name": "北京理工大学",
+      "short_name": "北理工",
+      "type": "理工类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211"],
+      "rank": 12,
+      "strong_majors": [
+        {"name": "兵器科学与技术", "discipline_rating": "A+"},
+        {"name": "机械工程", "discipline_rating": "A"},
+        {"name": "控制科学与工程", "discipline_rating": "A"},
+        {"name": "材料科学与工程", "discipline_rating": "A"},
+        {"name": "计算机科学与技术", "discipline_rating": "A-"}
+      ],
+      "description": "中国顶尖兵器工业大学，创建于1940年，国防科技实力雄厚。",
+      "highlights": ["国防科技顶尖", "北京区位优势", "学科特色鲜明"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["军工", "制造业", "互联网", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["学科偏军工", "部分专业涉密", "北京生活成本高"]
+    },
+    {
+      "id": "C0013",
+      "name": "北京师范大学",
+      "short_name": "北师大",
+      "type": "师范类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211"],
+      "rank": 13,
+      "strong_majors": [
+        {"name": "教育学", "discipline_rating": "A+"},
+        {"name": "心理学", "discipline_rating": "A+"},
+        {"name": "中国语言文学", "discipline_rating": "A+"},
+        {"name": "地理学", "discipline_rating": "A+"},
+        {"name": "生态学", "discipline_rating": "A"}
+      ],
+      "description": "中国顶尖师范大学，创建于1902年，教育学科实力举世瞩目。",
+      "highlights": ["教育学科顶尖", "师范类首选", "北京区位优势"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["教育", "科研机构", "政府机关", "媒体"],
+        "average_salary": "较高",
+        "further_study_rate": "50%"
+      },
+      "warnings": ["非师范专业就业一般", "北京生活成本高", "教育行业竞争激烈"]
+    },
+    {
+      "id": "C0014",
+      "name": "南开大学",
+      "short_name": "南开",
+      "type": "综合类",
+      "level": "本科",
+      "city": "天津",
+      "province": "天津",
+      "tags": ["双一流", "985", "211"],
+      "rank": 14,
+      "strong_majors": [
+        {"name": "世界史", "discipline_rating": "A+"},
+        {"name": "数学", "discipline_rating": "A"},
+        {"name": "化学", "discipline_rating": "A"},
+        {"name": "统计学", "discipline_rating": "A"},
+        {"name": "理论经济学", "discipline_rating": "A-"}
+      ],
+      "description": "天津顶尖综合性大学，创建于1919年，历史悠久。",
+      "highlights": ["历史悠久", "基础学科扎实", "天津生活成本适中"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["教育", "科研", "金融", "互联网"],
+        "average_salary": "较高",
+        "further_study_rate": "50%"
+      },
+      "warnings": ["理工科实力相对较弱", "地理位置不如北京"]
+    },
+    {
+      "id": "C0015",
+      "name": "天津大学",
+      "short_name": "天大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "天津",
+      "province": "天津",
+      "tags": ["双一流", "985", "211"],
+      "rank": 15,
+      "strong_majors": [
+        {"name": "化学工程与技术", "discipline_rating": "A+"},
+        {"name": "管理科学与工程", "discipline_rating": "A+"},
+        {"name": "机械工程", "discipline_rating": "A"},
+        {"name": "光学工程", "discipline_rating": "A"},
+        {"name": "建筑学", "discipline_rating": "A-"}
+      ],
+      "description": "中国第一所现代大学，创建于1895年，工科实力雄厚。",
+      "highlights": ["化学工程顶尖", "工科历史悠久", "天津生活成本适中"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["制造业", "化工", "金融", "建筑"],
+        "average_salary": "较高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["文科实力较弱", "地理位置不如北京"]
+    },
+    {
+      "id": "C0016",
+      "name": "大连理工大学",
+      "short_name": "大工",
+      "type": "理工类",
+      "level": "本科",
+      "city": "大连",
+      "province": "辽宁",
+      "tags": ["双一流", "985", "211"],
+      "rank": 16,
+      "strong_majors": [
+        {"name": "化学工程与技术", "discipline_rating": "A"},
+        {"name": "机械工程", "discipline_rating": "A"},
+        {"name": "力学", "discipline_rating": "A"},
+        {"name": "土木工程", "discipline_rating": "A-"},
+        {"name": "环境科学与工程", "discipline_rating": "A-"}
+      ],
+      "description": "东北地区顶尖理工科大学，创建于1949年，工科实力强劲。",
+      "highlights": ["工科实力雄厚", "海洋工程特色", "大连环境优美"],
+      "employment": {
+        "employment_rate": "94%",
+        "main_sectors": ["制造业", "化工", "互联网", "科研"],
+        "average_salary": "较高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["地理位置较偏", "南方就业认可度略低", "部分专业就业面窄"]
+    },
+    {
+      "id": "C0017",
+      "name": "吉林大学",
+      "short_name": "吉大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "长春",
+      "province": "吉林",
+      "tags": ["双一流", "985", "211"],
+      "rank": 17,
+      "strong_majors": [
+        {"name": "法学", "discipline_rating": "A"},
+        {"name": "马克思主义理论", "discipline_rating": "A"},
+        {"name": "数学", "discipline_rating": "A-"},
+        {"name": "物理学", "discipline_rating": "A-"},
+        {"name": "化学", "discipline_rating": "A-"}
+      ],
+      "description": "东北地区规模最大的综合性大学，创建于1946年。",
+      "highlights": ["学科门类齐全", "法学实力强劲", "校园规模大"],
+      "employment": {
+        "employment_rate": "93%",
+        "main_sectors": ["教育", "科研", "政府机关", "制造业"],
+        "average_salary": "较高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["地理位置较偏", "校园分散", "南方就业认可度略低"]
+    },
+    {
+      "id": "C0018",
+      "name": "山东大学",
+      "short_name": "山大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "济南",
+      "province": "山东",
+      "tags": ["双一流", "985", "211"],
+      "rank": 18,
+      "strong_majors": [
+        {"name": "数学", "discipline_rating": "A+"},
+        {"name": "中国语言文学", "discipline_rating": "A"},
+        {"name": "马克思主义理论", "discipline_rating": "A"},
+        {"name": "应用经济学", "discipline_rating": "A-"},
+        {"name": "临床医学", "discipline_rating": "A-"}
+      ],
+      "description": "山东省顶尖综合性大学，创建于1901年，数学学科实力强劲。",
+      "highlights": ["数学学科顶尖", "山东省内认可度高", "医学实力不错"],
+      "employment": {
+        "employment_rate": "94%",
+        "main_sectors": ["教育", "科研", "金融", "医疗"],
+        "average_salary": "较高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["校区分散", "理工科实力一般", "济南城市吸引力一般"]
+    },
+    {
+      "id": "C0019",
+      "name": "武汉大学",
+      "short_name": "武大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "武汉",
+      "province": "湖北",
+      "tags": ["双一流", "985", "211"],
+      "rank": 19,
+      "strong_majors": [
+        {"name": "马克思主义理论", "discipline_rating": "A+"},
+        {"name": "地球物理学", "discipline_rating": "A+"},
+        {"name": "测绘科学与技术", "discipline_rating": "A+"},
+        {"name": "图书情报与档案管理", "discipline_rating": "A+"},
+        {"name": "法学", "discipline_rating": "A"}
+      ],
+      "description": "湖北省顶尖综合性大学，创建于1893年，校园风景优美。",
+      "highlights": ["测绘学科顶尖", "法学实力强劲", "校园环境优美"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["金融", "互联网", "政府机关", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "48%"
+      },
+      "warnings": ["武汉夏季炎热", "部分专业就业一般", "校区较大"]
+    },
+    {
+      "id": "C0020",
+      "name": "华中科技大学",
+      "short_name": "华科",
+      "type": "综合类",
+      "level": "本科",
+      "city": "武汉",
+      "province": "湖北",
+      "tags": ["双一流", "985", "211"],
+      "rank": 20,
+      "strong_majors": [
+        {"name": "机械工程", "discipline_rating": "A+"},
+        {"name": "光学工程", "discipline_rating": "A+"},
+        {"name": "生物医学工程", "discipline_rating": "A+"},
+        {"name": "公共卫生与预防医学", "discipline_rating": "A+"},
+        {"name": "电气工程", "discipline_rating": "A"}
+      ],
+      "description": "湖北省顶尖理工科大学，创建于1952年，工科和医学实力强劲。",
+      "highlights": ["工科实力雄厚", "医学水平顶尖", "学风严谨"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["制造业", "互联网", "医疗", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["武汉夏季炎热", "校园较大", "部分专业学业压力大"]
+    },
+    {
+      "id": "C0021",
+      "name": "湖南大学",
+      "short_name": "湖大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "长沙",
+      "province": "湖南",
+      "tags": ["双一流", "985", "211"],
+      "rank": 21,
+      "strong_majors": [
+        {"name": "化学", "discipline_rating": "A-"},
+        {"name": "机械工程", "discipline_rating": "A-"},
+        {"name": "土木工程", "discipline_rating": "A-"},
+        {"name": "工商管理", "discipline_rating": "A-"},
+        {"name": "设计学", "discipline_rating": "B+"}
+      ],
+      "description": "湖南省顶尖综合性大学，创建于1926年，化学和工科实力不错。",
+      "highlights": ["化学学科较强", "岳麓山校区风景优美", "长沙生活成本适中"],
+      "employment": {
+        "employment_rate": "93%",
+        "main_sectors": ["制造业", "金融", "互联网", "教育"],
+        "average_salary": "较高",
+        "further_study_rate": "40%"
+      },
+      "warnings": ["学科实力相对较弱", "长沙城市吸引力一般"]
+    },
+    {
+      "id": "C0022",
+      "name": "中南大学",
+      "short_name": "中南",
+      "type": "综合类",
+      "level": "本科",
+      "city": "长沙",
+      "province": "湖南",
+      "tags": ["双一流", "985", "211"],
+      "rank": 22,
+      "strong_majors": [
+        {"name": "冶金工程", "discipline_rating": "A+"},
+        {"name": "矿业工程", "discipline_rating": "A+"},
+        {"name": "护理学", "discipline_rating": "A+"}
+      ],
+      "description": "湖南省顶尖综合性大学，创建于2000年，冶金和医学实力强劲。",
+      "highlights": ["冶金学科顶尖", "医学实力不错", "长沙生活成本适中"],
+      "employment": {
+        "employment_rate": "94%",
+        "main_sectors": ["制造业", "医疗", "互联网", "科研"],
+        "average_salary": "较高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["优势专业就业面较窄", "长沙城市吸引力一般"]
+    },
+    {
+      "id": "C0023",
+      "name": "中山大学",
+      "short_name": "中大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "广州",
+      "province": "广东",
+      "tags": ["双一流", "985", "211"],
+      "rank": 23,
+      "strong_majors": [
+        {"name": "生态学", "discipline_rating": "A+"},
+        {"name": "临床医学", "discipline_rating": "A"},
+        {"name": "基础医学", "discipline_rating": "A"},
+        {"name": "工商管理", "discipline_rating": "A"},
+        {"name": "公共管理", "discipline_rating": "A"}
+      ],
+      "description": "广东省顶尖综合性大学，创建于1924年，华南地区影响力大。",
+      "highlights": ["华南地区顶尖", "医学实力强劲", "广州就业机会多"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["医疗", "金融", "互联网", "政府机关"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["校区分散", "广州夏季炎热", "部分专业竞争激烈"]
+    },
+    {
+      "id": "C0024",
+      "name": "华南理工大学",
+      "short_name": "华工",
+      "type": "理工类",
+      "level": "本科",
+      "city": "广州",
+      "province": "广东",
+      "tags": ["双一流", "985", "211"],
+      "rank": 24,
+      "strong_majors": [
+        {"name": "轻工技术与工程", "discipline_rating": "A+"},
+        {"name": "建筑学", "discipline_rating": "A"},
+        {"name": "化学工程与技术", "discipline_rating": "A"},
+        {"name": "材料科学与工程", "discipline_rating": "A-"},
+        {"name": "电气工程", "discipline_rating": "A-"}
+      ],
+      "description": "华南地区顶尖理工科大学，创建于1952年，轻工和建筑实力强劲。",
+      "highlights": ["华南工科顶尖", "珠三角就业优势", "广州区位优势"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["制造业", "互联网", "建筑", "金融"],
+        "average_salary": "很高",
+        "further_study_rate": "40%"
+      },
+      "warnings": ["文科实力较弱", "广州夏季炎热", "部分专业就业面窄"]
+    },
+    {
+      "id": "C0025",
+      "name": "四川大学",
+      "short_name": "川大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "成都",
+      "province": "四川",
+      "tags": ["双一流", "985", "211"],
+      "rank": 25,
+      "strong_majors": [
+        {"name": "口腔医学", "discipline_rating": "A+"},
+        {"name": "中国语言文学", "discipline_rating": "A"},
+        {"name": "护理学", "discipline_rating": "A-"},
+        {"name": "临床医学", "discipline_rating": "A-"},
+        {"name": "数学", "discipline_rating": "B+"}
+      ],
+      "description": "西南地区顶尖综合性大学，创建于1896年，口腔医学世界知名。",
+      "highlights": ["口腔医学顶尖", "学科门类齐全", "成都生活舒适"],
+      "employment": {
+        "employment_rate": "94%",
+        "main_sectors": ["医疗", "教育", "金融", "互联网"],
+        "average_salary": "较高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["地理位置较偏", "南方沿海就业认可度略低", "校区较大"]
+    },
+    {
+      "id": "C0026",
+      "name": "重庆大学",
+      "short_name": "重大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "重庆",
+      "province": "重庆",
+      "tags": ["双一流", "985", "211"],
+      "rank": 26,
+      "strong_majors": [
+        {"name": "电气工程", "discipline_rating": "A-"},
+        {"name": "机械工程", "discipline_rating": "B+"},
+        {"name": "土木工程", "discipline_rating": "B+"},
+        {"name": "计算机科学与技术", "discipline_rating": "B+"},
+        {"name": "工商管理", "discipline_rating": "B+"}
+      ],
+      "description": "重庆市顶尖综合性大学，创建于1929年，工科实力不错。",
+      "highlights": ["西南地区工科强校", "重庆生活成本适中", "城市发展快"],
+      "employment": {
+        "employment_rate": "93%",
+        "main_sectors": ["制造业", "建筑", "互联网", "金融"],
+        "average_salary": "较高",
+        "further_study_rate": "38%"
+      },
+      "warnings": ["学科实力相对较弱", "重庆夏季炎热", "地理位置较偏"]
+    },
+    {
+      "id": "C0027",
+      "name": "电子科技大学",
+      "short_name": "电子科大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "成都",
+      "province": "四川",
+      "tags": ["双一流", "985", "211"],
+      "rank": 27,
+      "strong_majors": [
+        {"name": "电子科学与技术", "discipline_rating": "A+"},
+        {"name": "信息与通信工程", "discipline_rating": "A+"},
+        {"name": "计算机科学与技术", "discipline_rating": "A"},
+        {"name": "软件工程", "discipline_rating": "A-"},
+        {"name": "控制科学与工程", "discipline_rating": "B+"}
+      ],
+      "description": "中国顶尖电子信息大学，创建于1956年，电子信息领域实力强劲。",
+      "highlights": ["电子信息顶尖", "互联网就业优势", "成都生活舒适"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["互联网", "电子信息", "通信", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["学科偏窄", "地理位置较偏", "成都房价较高"]
+    },
+    {
+      "id": "C0028",
+      "name": "西北工业大学",
+      "short_name": "西工大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "西安",
+      "province": "陕西",
+      "tags": ["双一流", "985", "211"],
+      "rank": 28,
+      "strong_majors": [
+        {"name": "航空宇航科学与技术", "discipline_rating": "A+"},
+        {"name": "材料科学与工程", "discipline_rating": "A"},
+        {"name": "计算机科学与技术", "discipline_rating": "A-"},
+        {"name": "机械工程", "discipline_rating": "A-"},
+        {"name": "控制科学与工程", "discipline_rating": "A-"}
+      ],
+      "description": "中国顶尖国防科技大学，创建于1938年，航空航天实力雄厚。",
+      "highlights": ["航空航天顶尖", "国防背景深厚", "学风严谨"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["航空航天", "军工", "互联网", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "48%"
+      },
+      "warnings": ["学科偏军工", "部分专业涉密", "西安空气质量一般"]
+    },
+    {
+      "id": "C0029",
+      "name": "兰州大学",
+      "short_name": "兰大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "兰州",
+      "province": "甘肃",
+      "tags": ["双一流", "985", "211"],
+      "rank": 29,
+      "strong_majors": [
+        {"name": "草学", "discipline_rating": "A+"},
+        {"name": "物理学", "discipline_rating": "A-"},
+        {"name": "化学", "discipline_rating": "A-"},
+        {"name": "地理学", "discipline_rating": "B+"},
+        {"name": "数学", "discipline_rating": "B+"}
+      ],
+      "description": "西北地区顶尖综合性大学，创建于1909年，基础学科实力不错。",
+      "highlights": ["基础学科扎实", "保研率较高", "学费较低"],
+      "employment": {
+        "employment_rate": "91%",
+        "main_sectors": ["教育", "科研", "政府机关", "互联网"],
+        "average_salary": "较高",
+        "further_study_rate": "48%"
+      },
+      "warnings": ["地理位置偏远", "南方就业认可度低", "城市发展一般"]
+    },
+    {
+      "id": "C0030",
+      "name": "厦门大学",
+      "short_name": "厦大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "厦门",
+      "province": "福建",
+      "tags": ["双一流", "985", "211"],
+      "rank": 30,
+      "strong_majors": [
+        {"name": "应用经济学", "discipline_rating": "A"},
+        {"name": "化学", "discipline_rating": "A"},
+        {"name": "统计学", "discipline_rating": "A"},
+        {"name": "工商管理", "discipline_rating": "A"},
+        {"name": "法学", "discipline_rating": "A-"}
+      ],
+      "description": "福建省顶尖综合性大学，创建于1921年，校园风景优美。",
+      "highlights": ["财经实力强劲", "校园环境优美", "厦门宜居"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["金融", "互联网", "教育", "政府机关"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["理工科实力一般", "厦门房价较高", "城市规模较小"]
+    },
+    {
+      "id": "C0031",
+      "name": "东南大学",
+      "short_name": "东大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "南京",
+      "province": "江苏",
+      "tags": ["双一流", "985", "211"],
+      "rank": 31,
+      "strong_majors": [
+        {"name": "建筑学", "discipline_rating": "A+"},
+        {"name": "土木工程", "discipline_rating": "A+"},
+        {"name": "交通运输工程", "discipline_rating": "A+"},
+        {"name": "艺术学理论", "discipline_rating": "A+"},
+        {"name": "信息与通信工程", "discipline_rating": "A-"}
+      ],
+      "description": "江苏省顶尖理工科大学，创建于1902年，建筑和土木实力强劲。",
+      "highlights": ["建筑学科顶尖", "工科实力雄厚", "南京生活成本适中"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["建筑", "互联网", "制造业", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["文科实力较弱", "部分专业就业面窄"]
+    },
+    {
+      "id": "C0032",
+      "name": "同济大学",
+      "short_name": "同济",
+      "type": "综合类",
+      "level": "本科",
+      "city": "上海",
+      "province": "上海",
+      "tags": ["双一流", "985", "211"],
+      "rank": 32,
+      "strong_majors": [
+        {"name": "土木工程", "discipline_rating": "A+"},
+        {"name": "城乡规划学", "discipline_rating": "A+"},
+        {"name": "风景园林学", "discipline_rating": "A+"},
+        {"name": "建筑学", "discipline_rating": "A"},
+        {"name": "交通运输工程", "discipline_rating": "A-"}
+      ],
+      "description": "上海市顶尖理工科大学，创建于1907年，建筑和土木实力强劲。",
+      "highlights": ["建筑学科顶尖", "上海区位优势", "国际化程度高"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["建筑", "土木", "互联网", "金融"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["上海生活成本高", "部分专业就业面窄", "竞争激烈"]
+    },
+    {
+      "id": "C0033",
+      "name": "中国农业大学",
+      "short_name": "中农大",
+      "type": "农林类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211"],
+      "rank": 33,
+      "strong_majors": [
+        {"name": "农业工程", "discipline_rating": "A+"},
+        {"name": "食品科学与工程", "discipline_rating": "A+"},
+        {"name": "作物学", "discipline_rating": "A+"},
+        {"name": "农业资源与环境", "discipline_rating": "A+"},
+        {"name": "植物保护", "discipline_rating": "A"}
+      ],
+      "description": "中国顶尖农业大学，创建于1905年，农业科学实力强劲。",
+      "highlights": ["农业科学顶尖", "北京区位优势", "食品科学实力强"],
+      "employment": {
+        "employment_rate": "92%",
+        "main_sectors": ["农业", "食品", "科研", "政府机关"],
+        "average_salary": "较高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["学科偏农业", "社会认可度一般", "北京生活成本高"]
+    },
+    {
+      "id": "C0034",
+      "name": "西北农林科技大学",
+      "short_name": "西农",
+      "type": "农林类",
+      "level": "本科",
+      "city": "杨凌",
+      "province": "陕西",
+      "tags": ["双一流", "985", "211"],
+      "rank": 34,
+      "strong_majors": [
+        {"name": "林学", "discipline_rating": "A-"},
+        {"name": "园艺学", "discipline_rating": "B+"},
+        {"name": "农业资源与环境", "discipline_rating": "B+"},
+        {"name": "食品科学与工程", "discipline_rating": "B+"},
+        {"name": "作物学", "discipline_rating": "B"}
+      ],
+      "description": "西北地区顶尖农业大学，创建于1934年，农林学科实力不错。",
+      "highlights": ["农林学科较强", "学费较低", "保研率较高"],
+      "employment": {
+        "employment_rate": "90%",
+        "main_sectors": ["农业", "食品", "教育", "政府机关"],
+        "average_salary": "较高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["地理位置偏远", "学科偏农业", "社会认可度一般"]
+    },
+    {
+      "id": "C0035",
+      "name": "中央民族大学",
+      "short_name": "中央民大",
+      "type": "民族类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "985", "211"],
+      "rank": 35,
+      "strong_majors": [
+        {"name": "民族学", "discipline_rating": "A+"},
+        {"name": "中国语言文学", "discipline_rating": "B+"},
+        {"name": "社会学", "discipline_rating": "B+"},
+        {"name": "历史学", "discipline_rating": "B"},
+        {"name": "法学", "discipline_rating": "B"}
+      ],
+      "description": "中国顶尖民族大学，创建于1941年，民族学科实力强劲。",
+      "highlights": ["民族学顶尖", "北京区位优势", "学科特色鲜明"],
+      "employment": {
+        "employment_rate": "92%",
+        "main_sectors": ["政府机关", "教育", "媒体", "民族事务"],
+        "average_salary": "较高",
+        "further_study_rate": "40%"
+      },
+      "warnings": ["学科偏窄", "综合实力较弱", "北京生活成本高"]
+    },
+    {
+      "id": "C0036",
+      "name": "国防科技大学",
+      "short_name": "国防科大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "长沙",
+      "province": "湖南",
+      "tags": ["双一流", "985", "211"],
+      "rank": 36,
+      "strong_majors": [
+        {"name": "计算机科学与技术", "discipline_rating": "A+"},
+        {"name": "软件工程", "discipline_rating": "A+"},
+        {"name": "管理科学与工程", "discipline_rating": "A+"},
+        {"name": "信息与通信工程", "discipline_rating": "A"},
+        {"name": "控制科学与工程", "discipline_rating": "A"}
+      ],
+      "description": "中国顶尖军事院校，创建于1953年，计算机和军事科技实力强劲。",
+      "highlights": ["计算机学科顶尖", "军事背景深厚", "科研实力强"],
+      "employment": {
+        "employment_rate": "100%",
+        "main_sectors": ["军队", "国防科研", "互联网"],
+        "average_salary": "很高",
+        "further_study_rate": "50%"
+      },
+      "warnings": ["招生特殊", "军事化管理", "部分专业涉密"]
+    },
+    {
+      "id": "C0037",
+      "name": "华东师范大学",
+      "short_name": "华东师大",
+      "type": "师范类",
+      "level": "本科",
+      "city": "上海",
+      "province": "上海",
+      "tags": ["双一流", "985", "211"],
+      "rank": 37,
+      "strong_majors": [
+        {"name": "教育学", "discipline_rating": "A+"},
+        {"name": "心理学", "discipline_rating": "A+"},
+        {"name": "中国语言文学", "discipline_rating": "A"},
+        {"name": "世界史", "discipline_rating": "A"},
+        {"name": "地理学", "discipline_rating": "A-"}
+      ],
+      "description": "华东地区顶尖师范大学，创建于1951年，教育学科实力强劲。",
+      "highlights": ["教育学科顶尖", "上海区位优势", "非师范专业也不错"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["教育", "科研", "互联网", "政府机关"],
+        "average_salary": "很高",
+        "further_study_rate": "48%"
+      },
+      "warnings": ["上海生活成本高", "教育行业竞争激烈"]
+    },
+    {
+      "id": "C0038",
+      "name": "东北大学",
+      "short_name": "东大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "沈阳",
+      "province": "辽宁",
+      "tags": ["双一流", "985", "211"],
+      "rank": 38,
+      "strong_majors": [
+        {"name": "控制科学与工程", "discipline_rating": "A"},
+        {"name": "材料科学与工程", "discipline_rating": "B+"},
+        {"name": "计算机科学与技术", "discipline_rating": "B+"},
+        {"name": "冶金工程", "discipline_rating": "B+"},
+        {"name": "机械工程", "discipline_rating": "B"}
+      ],
+      "description": "东北地区顶尖理工科大学，创建于1923年，控制科学实力强劲。",
+      "highlights": ["控制科学顶尖", "东北认可度高", "学费较低"],
+      "employment": {
+        "employment_rate": "92%",
+        "main_sectors": ["制造业", "互联网", "科研", "政府机关"],
+        "average_salary": "较高",
+        "further_study_rate": "38%"
+      },
+      "warnings": ["地理位置较偏", "南方就业认可度低", "沈阳经济一般"]
+    },
+    {
+      "id": "C0039",
+      "name": "中国海洋大学",
+      "short_name": "海大",
+      "type": "综合类",
+      "level": "本科",
+      "city": "青岛",
+      "province": "山东",
+      "tags": ["双一流", "985", "211"],
+      "rank": 39,
+      "strong_majors": [
+        {"name": "海洋科学", "discipline_rating": "A+"},
+        {"name": "水产", "discipline_rating": "A+"},
+        {"name": "环境科学与工程", "discipline_rating": "B+"},
+        {"name": "食品科学与工程", "discipline_rating": "B+"},
+        {"name": "生物学", "discipline_rating": "B"}
+      ],
+      "description": "中国顶尖海洋大学，创建于1924年，海洋科学实力强劲。",
+      "highlights": ["海洋科学顶尖", "青岛环境优美", "学科特色鲜明"],
+      "employment": {
+        "employment_rate": "93%",
+        "main_sectors": ["海洋科研", "水产", "环保", "教育"],
+        "average_salary": "较高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["学科偏海洋", "就业面较窄", "青岛房价较高"]
+    },
+    {
+      "id": "C0040",
+      "name": "北京邮电大学",
+      "short_name": "北邮",
+      "type": "理工类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "211"],
+      "rank": 40,
+      "strong_majors": [
+        {"name": "信息与通信工程", "discipline_rating": "A+"},
+        {"name": "计算机科学与技术", "discipline_rating": "A"},
+        {"name": "软件工程", "discipline_rating": "A-"},
+        {"name": "电子科学与技术", "discipline_rating": "B+"},
+        {"name": "管理科学与工程", "discipline_rating": "B+"}
+      ],
+      "description": "中国顶尖邮电大学，创建于1955年，通信领域实力强劲。",
+      "highlights": ["通信领域顶尖", "互联网就业优势", "北京区位优势"],
+      "employment": {
+        "employment_rate": "98%",
+        "main_sectors": ["互联网", "通信", "金融", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "40%"
+      },
+      "warnings": ["学科偏窄", "北京生活成本高", "竞争激烈"]
+    },
+    {
+      "id": "C0041",
+      "name": "北京交通大学",
+      "short_name": "北交大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "211"],
+      "rank": 41,
+      "strong_majors": [
+        {"name": "系统科学", "discipline_rating": "A+"},
+        {"name": "交通运输工程", "discipline_rating": "A-"},
+        {"name": "信息与通信工程", "discipline_rating": "B+"},
+        {"name": "计算机科学与技术", "discipline_rating": "B+"},
+        {"name": "土木工程", "discipline_rating": "B+"}
+      ],
+      "description": "中国顶尖交通大学，创建于1896年，交通运输领域实力强劲。",
+      "highlights": ["交通运输顶尖", "北京区位优势", "行业认可度高"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["交通", "互联网", "金融", "政府机关"],
+        "average_salary": "很高",
+        "further_study_rate": "40%"
+      },
+      "warnings": ["部分专业就业面窄", "北京生活成本高"]
+    },
+    {
+      "id": "C0042",
+      "name": "北京科技大学",
+      "short_name": "北科大",
+      "type": "理工类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "211"],
+      "rank": 42,
+      "strong_majors": [
+        {"name": "科学技术史", "discipline_rating": "A+"},
+        {"name": "材料科学与工程", "discipline_rating": "A"},
+        {"name": "冶金工程", "discipline_rating": "A"},
+        {"name": "矿业工程", "discipline_rating": "A-"},
+        {"name": "计算机科学与技术", "discipline_rating": "B+"}
+      ],
+      "description": "中国顶尖冶金大学，创建于1952年，材料和冶金实力强劲。",
+      "highlights": ["材料科学顶尖", "北京区位优势", "行业认可度高"],
+      "employment": {
+        "employment_rate": "95%",
+        "main_sectors": ["制造业", "材料", "互联网", "科研"],
+        "average_salary": "很高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["部分专业就业面窄", "北京生活成本高"]
+    },
+    {
+      "id": "C0043",
+      "name": "对外经济贸易大学",
+      "short_name": "对外经贸",
+      "type": "财经类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "211"],
+      "rank": 43,
+      "strong_majors": [
+        {"name": "应用经济学", "discipline_rating": "A"},
+        {"name": "法学", "discipline_rating": "A-"},
+        {"name": "工商管理", "discipline_rating": "B+"},
+        {"name": "外国语言文学", "discipline_rating": "B+"},
+        {"name": "统计学", "discipline_rating": "B"}
+      ],
+      "description": "中国顶尖财经大学，创建于1951年，国际经济贸易实力强劲。",
+      "highlights": ["财经实力顶尖", "国际化程度高", "北京区位优势"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["金融", "外贸", "咨询", "政府机关"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["学科偏财经", "北京生活成本高", "竞争激烈"]
+    },
+    {
+      "id": "C0044",
+      "name": "中央财经大学",
+      "short_name": "中财",
+      "type": "财经类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "211"],
+      "rank": 44,
+      "strong_majors": [
+        {"name": "应用经济学", "discipline_rating": "A+"},
+        {"name": "工商管理", "discipline_rating": "A-"},
+        {"name": "统计学", "discipline_rating": "B+"},
+        {"name": "法学", "discipline_rating": "B"},
+        {"name": "公共管理", "discipline_rating": "B"}
+      ],
+      "description": "中国顶尖财经大学，创建于1949年，金融和财政实力强劲。",
+      "highlights": ["金融学科顶尖", "校友资源丰富", "北京区位优势"],
+      "employment": {
+        "employment_rate": "97%",
+        "main_sectors": ["金融", "政府机关", "咨询", "互联网"],
+        "average_salary": "很高",
+        "further_study_rate": "42%"
+      },
+      "warnings": ["学科偏财经", "北京生活成本高", "竞争激烈"]
+    },
+    {
+      "id": "C0045",
+      "name": "北京外国语大学",
+      "short_name": "北外",
+      "type": "语言类",
+      "level": "本科",
+      "city": "北京",
+      "province": "北京",
+      "tags": ["双一流", "211"],
+      "rank": 45,
+      "strong_majors": [
+        {"name": "外国语言文学", "discipline_rating": "A+"},
+        {"name": "政治学", "discipline_rating": "B+"},
+        {"name": "法学", "discipline_rating": "B"},
+        {"name": "中国语言文学", "discipline_rating": "B"}
+      ],
+      "description": "中国顶尖语言大学，创建于1941年，外语学科实力强劲。",
+      "highlights": ["外语学科顶尖", "国际化程度高", "北京区位优势"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["外交", "外贸", "媒体", "教育"],
+        "average_salary": "很高",
+        "further_study_rate": "48%"
+      },
+      "warnings": ["学科偏语言", "就业面较窄", "北京生活成本高"]
+    },
+    {
+      "id": "C0046",
+      "name": "上海财经大学",
+      "short_name": "上财",
+      "type": "财经类",
+      "level": "本科",
+      "city": "上海",
+      "province": "上海",
+      "tags": ["双一流", "211"],
+      "rank": 46,
+      "strong_majors": [
+        {"name": "应用经济学", "discipline_rating": "A"},
+        {"name": "统计学", "discipline_rating": "A"},
+        {"name": "工商管理", "discipline_rating": "A-"},
+        {"name": "理论经济学", "discipline_rating": "B+"},
+        {"name": "法学", "discipline_rating": "B"}
+      ],
+      "description": "华东地区顶尖财经大学，创建于1917年，金融和统计实力强劲。",
+      "highlights": ["财经实力顶尖", "上海区位优势", "校友资源丰富"],
+      "employment": {
+        "employment_rate": "98%",
+        "main_sectors": ["金融", "咨询", "互联网", "政府机关"],
+        "average_salary": "很高",
+        "further_study_rate": "40%"
+      },
+      "warnings": ["上海生活成本高", "竞争激烈", "学科偏财经"]
+    },
+    {
+      "id": "C0047",
+      "name": "上海外国语大学",
+      "short_name": "上外",
+      "type": "语言类",
+      "level": "本科",
+      "city": "上海",
+      "province": "上海",
+      "tags": ["双一流", "211"],
+      "rank": 47,
+      "strong_majors": [
+        {"name": "外国语言文学", "discipline_rating": "A+"},
+        {"name": "政治学", "discipline_rating": "B+"},
+        {"name": "应用经济学", "discipline_rating": "B"},
+        {"name": "中国语言文学", "discipline_rating": "B"}
+      ],
+      "description": "华东地区顶尖语言大学，创建于1949年，外语学科实力强劲。",
+      "highlights": ["外语学科顶尖", "上海区位优势", "国际化程度高"],
+      "employment": {
+        "employment_rate": "96%",
+        "main_sectors": ["外贸", "金融", "媒体", "教育"],
+        "average_salary": "很高",
+        "further_study_rate": "45%"
+      },
+      "warnings": ["上海生活成本高", "学科偏语言", "就业面较窄"]
+    }
+  ]
+}
+   

@@ -31,14 +31,15 @@ class ProgressDisplay:
         self.running = False
         self.current_step = ""
         self.thread = None
+        self.lock = threading.Lock()
     
     def _dot_animation(self):
         dots = ""
         while self.running:
-            dots = dots + "." if len(dots) < 3 else ""
-            sys.stdout.write("\r" + " " * 80 + "\r")
-            sys.stdout.write(f"{self.current_step}{dots}")
-            sys.stdout.flush()
+            with self.lock:
+                dots = dots + "." if len(dots) < 3 else ""
+                sys.stdout.write(f"\r{self.current_step}{dots}")
+                sys.stdout.flush()
             time.sleep(0.5)
     
     def start(self, step):
@@ -48,13 +49,15 @@ class ProgressDisplay:
         self.thread.start()
     
     def update(self, step):
-        self.current_step = step
+        with self.lock:
+            print()
+            self.current_step = step
     
     def stop(self):
         self.running = False
         if self.thread:
             self.thread.join(timeout=1)
-        sys.stdout.write("\r" + " " * 80 + "\r")
+        sys.stdout.write("\r" + " " * 100 + "\r")
         sys.stdout.flush()
 
 def handle_command(cmd, conversation_manager, recorder):

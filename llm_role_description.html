@@ -472,6 +472,58 @@ graph LR
             </div>
         </div>
         
+        <!-- 体验一致性保障 -->
+        <div class="card">
+            <h2>体验一致性保障机制</h2>
+            <div class="description">
+                为解决大模型输出不一致的问题，系统采用了多重保障机制：
+            </div>
+            <div class="mermaid">
+graph TD
+    subgraph 一致性保障机制
+        A["降低温度参数<br/>0.7 → 0.3"]
+        B["状态动态提示词注入"]
+        C["推荐验证门"]
+        D["LLM信息提取"]
+        E["提问规则限制"]
+    end
+    
+    subgraph 阶段控制
+        S1["信息收集阶段"]
+        S2["推荐准备阶段"]
+        S3["推荐与咨询阶段"]
+    end
+    
+    B --> S1
+    B --> S2
+    B --> S3
+    
+    S1 -->|"所有信息收集完毕"| S2
+    S2 -->|"生成推荐"| S3
+    
+    C -->|"检测到提前推荐"| S1
+    
+    style A fill:#fbbf24,color:#92400e
+    style B fill:#fbbf24,color:#92400e
+    style C fill:#fbbf24,color:#92400e
+    style D fill:#fbbf24,color:#92400e
+    style E fill:#fbbf24,color:#92400e
+    style S1 fill:#22c55e,color:white
+    style S2 fill:#3b82f6,color:white
+    style S3 fill:#8b5cf6,color:white
+            </div>
+            <ul class="feature-list">
+                <li><strong>降低温度参数</strong>：从0.7降低到0.3，减少输出随机性，使相同输入产生更一致的输出</li>
+                <li><strong>状态动态提示词注入</strong>：根据对话状态动态生成阶段指令，控制大模型行为</li>
+                <li><strong>推荐验证门</strong>：在信息收集阶段，如果大模型返回推荐内容，自动重新调用并注入纠正性指令</li>
+                <li><strong>LLM信息提取</strong>：每次用户输入后，调用大模型提取结构化信息并更新用户信息，确保信息收集进度正确推进</li>
+                <li><strong>提问规则限制</strong>：每次最多只问1-2个问题，按相关性分组逐步提问</li>
+            </ul>
+            <div class="highlight-box">
+                <p><strong>阶段转换规则：</strong>只有当所有必填信息收集完毕后，才能进入院校推荐阶段。在信息收集阶段，即使考生明确询问推荐，也应先礼貌地引导考生提供缺失信息。</p>
+            </div>
+        </div>
+        
         <!-- 大模型配置 -->
         <div class="card">
             <h2>大模型配置</h2>
@@ -481,7 +533,7 @@ graph LR
             <ul class="feature-list">
                 <li><strong>模型名称</strong>：glm-4 (可配置)</li>
                 <li><strong>API Base</strong>：https://open.bigmodel.cn/api/paas/v4</li>
-                <li><strong>温度参数</strong>：0.7（控制输出随机性）</li>
+                <li><strong>温度参数</strong>：0.3（控制输出随机性，确保一致性）</li>
                 <li><strong>最大token</strong>：4096（控制响应长度）</li>
                 <li><strong>重试机制</strong>：最多3次，间隔5秒，指数退避</li>
                 <li><strong>支持网络搜索</strong>：通过web_search工具获取最新信息</li>

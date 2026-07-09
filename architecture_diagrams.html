@@ -316,6 +316,57 @@ graph LR
             </p>
         </div>
         
+        <!-- 体验一致性保障 -->
+        <div class="card">
+            <h2>体验一致性保障机制</h2>
+            <div class="mermaid">
+graph TD
+    subgraph 一致性保障机制
+        A["降低温度参数<br/>0.7 → 0.3"]
+        B["状态动态提示词注入"]
+        C["推荐验证门"]
+        D["LLM信息提取"]
+        E["提问规则限制"]
+    end
+    
+    subgraph 阶段控制
+        S1["信息收集阶段"]
+        S2["推荐准备阶段"]
+        S3["推荐与咨询阶段"]
+    end
+    
+    B --> S1
+    B --> S2
+    B --> S3
+    
+    S1 -->|"所有信息收集完毕"| S2
+    S2 -->|"生成推荐"| S3
+    
+    C -->|"检测到提前推荐"| S1
+    
+    style A fill:#fbbf24,color:#92400e
+    style B fill:#fbbf24,color:#92400e
+    style C fill:#fbbf24,color:#92400e
+    style D fill:#fbbf24,color:#92400e
+    style E fill:#fbbf24,color:#92400e
+    style S1 fill:#22c55e,color:white
+    style S2 fill:#3b82f6,color:white
+    style S3 fill:#8b5cf6,color:white
+            </div>
+            <p class="diagram-description">
+                <strong>体验一致性保障机制说明：</strong><br/>
+                <strong>降低温度参数</strong>：减少大模型输出的随机性，使相同输入产生更一致的输出<br/>
+                <strong>状态动态提示词注入</strong>：根据对话状态动态生成阶段指令，控制大模型行为<br/>
+                <strong>推荐验证门</strong>：在信息收集阶段，如果大模型返回推荐内容，自动重新调用并注入纠正性指令<br/>
+                <strong>LLM信息提取</strong>：每次用户输入后，调用大模型提取结构化信息并更新用户信息<br/>
+                <strong>提问规则限制</strong>：每次最多只问1-2个问题，按相关性分组逐步提问
+            </p>
+            
+            <div class="highlight-box" style="background: linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(249, 115, 22, 0.1)); border-left-color: #fbbf24;">
+                <p><strong>阶段转换规则：</strong>只有当所有必填信息（省份、分数、位次、选科组合、家庭背景、预算、专业偏好、城市偏好、就业倾向、读研计划、考公意向、留学计划）收集完毕后，才能进入院校推荐阶段。在信息收集阶段，即使考生明确询问推荐，也应先礼貌地引导考生提供缺失信息。</p>
+            </div>
+        </div>
+        
         <div class="footer">
             SmartAdmit - 基于大模型的高考志愿填报智能助手
         </div>

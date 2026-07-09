@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartAdmit 架构图</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.8);
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        
+        .card h2 {
+            color: #333;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .card h2::before {
+            content: '';
+            width: 12px;
+            height: 12px;
+            background: #667eea;
+            border-radius: 50%;
+        }
+        
+        .mermaid {
+            background: #f8fafc;
+            border-radius: 8px;
+            padding: 20px;
+            overflow-x: auto;
+        }
+        
+        .diagram-description {
+            color: #666;
+            font-size: 0.95rem;
+            margin-top: 15px;
+            line-height: 1.6;
+        }
+        
+        .diagram-description strong {
+            color: #333;
+        }
+        
+        .footer {
+            text-align: center;
+            color: rgba(255,255,255,0.6);
+            font-size: 0.9rem;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            .card h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SmartAdmit 系统架构图</h1>
+        <p class="subtitle">基于大模型的高考志愿填报智能助手</p>
+        
+        <!-- 系统架构图 -->
+        <div class="card">
+            <h2>系统架构图</h2>
+            <div class="mermaid">
+graph TB
+    subgraph 用户层
+        UI["命令行交互界面"]
+    end
+    
+    subgraph 业务逻辑层
+        Main["main.py<br/>(主入口)"]
+        CM["ConversationManager<br/>(对话流程管理)"]
+        Recorder["Recorder<br/>(对话记录器)"]
+        CS["CollegeService<br/>(院校数据服务)"]
+        SS["SearchService<br/>(搜索服务)"]
+    end
+    
+    subgraph 基础设施层
+        LLM["LLMClient<br/>(大模型API客户端)"]
+        Config["Config<br/>(配置管理)"]
+        Logging["logging<br/>(日志系统)"]
+        Prompts["prompts<br/>(提示词)"]
+    end
+    
+    subgraph 数据层
+        Colleges["colleges.json<br/>(院校数据库)"]
+        Conversations["conversations/<br/>(对话历史文件)"]
+        Logs["smartadmit.log<br/>(日志文件)"]
+    end
+    
+    subgraph 外部依赖
+        ZhipuAI["智谱AI API"]
+        WebSearch["网络搜索"]
+    end
+    
+    UI --> Main
+    Main --> CM
+    Main --> Recorder
+    CM --> CS
+    CM --> SS
+    CM --> LLM
+    CS --> Colleges
+    SS --> WebSearch
+    LLM --> ZhipuAI
+    CM --> Config
+    CM --> Logging
+    CM --> Prompts
+    Recorder --> Conversations
+    Logging --> Logs
+            </div>
+            <p class="diagram-description">
+                <strong>架构分层说明：</strong><br/>
+                - <strong>用户层</strong>：命令行交互界面，提供友好的对话体验<br/>
+                - <strong>业务逻辑层</strong>：核心业务处理，包括对话管理、院校数据服务和搜索服务<br/>
+                - <strong>基础设施层</strong>：大模型客户端、配置管理、日志系统和提示词管理<br/>
+                - <strong>数据层</strong>：内置院校数据、对话历史和运行日志<br/>
+                - <strong>外部依赖</strong>：智谱AI大模型API和网络搜索能力
+            </p>
+        </div>
+        
+        <!-- 核心业务流程图 -->
+        <div class="card">
+            <h2>核心业务流程图</h2>
+            <div class="mermaid">
+flowchart TD
+    A["用户输入"] --> B{"main.py"}
+    
+    subgraph main.py
+        B --> C["handle_command() /<br/>generate_response()"]
+    end
+    
+    C --> D{"ConversationManager"}
+    
+    subgraph ConversationManager
+        D --> E["1. 构建 system_prompt"]
+        E --> F["2. 调用 CollegeService<br/>获取院校数据"]
+        F --> G["3. 调用 LLMClient.chat(messages)"]
+        G --> H["4. extract_user_info(response)"]
+        H --> I["5. process_search_queries(response)"]
+        
+        I --> J{"需要搜索？"}
+        J -->|是| K["SearchService.search(query)"]
+        K --> L["LLMClient.web_search(query)"]
+        L --> M["LLM总结搜索结果"]
+        M --> N["替换搜索占位符"]
+        N --> O["6. 返回响应文本"]
+        
+        J -->|否| O
+    end
+    
+    O --> P["用户显示响应"]
+    
+    style A fill:#667eea,color:white
+    style P fill:#764ba2,color:white
+    style D fill:#f0f0f0
+    style B fill:#f0f0f0
+            </div>
+            <p class="diagram-description">
+                <strong>业务流程说明：</strong><br/>
+                用户输入后，系统通过 <strong>main.py</strong> 路由到 <strong>ConversationManager</strong>，构建系统提示词并调用大模型。<br/>
+                如果大模型响应中包含搜索指令，系统会调用 <strong>SearchService</strong> 进行联网搜索，获取最新信息后由大模型总结并替换占位符，最后将完整响应返回给用户。
+            </p>
+        </div>
+        
+        <!-- 数据流转图 -->
+        <div class="card">
+            <h2>数据流转图</h2>
+            <div class="mermaid">
+flowchart LR
+    subgraph 输入层
+        Input1["用户输入"]
+        Input2["环境变量"]
+        Input3["院校数据"]
+    end
+    
+    subgraph 处理层
+        CM2["ConversationManager<br/>(核心处理)"]
+        LLM2["LLMClient<br/>(LLM调用)"]
+        SS2["SearchService<br/>(网络搜索)"]
+        CS2["CollegeService<br/>(数据查询)"]
+    end
+    
+    subgraph 输出层
+        Output1["对话响应"]
+        Output2["保存文件"]
+        Output3["日志"]
+    end
+    
+    Input1 --> CM2
+    Input2 --> CM2
+    Input3 --> CS2
+    
+    CM2 --> LLM2
+    CM2 --> SS2
+    CM2 --> CS2
+    
+    LLM2 --> Output1
+    SS2 --> Output1
+    CS2 --> Output1
+    
+    CM2 --> Output2
+    CM2 --> Output3
+    
+    style Input1 fill:#4ade80,color:#166534
+    style Input2 fill:#4ade80,color:#166534
+    style Input3 fill:#4ade80,color:#166534
+    style Output1 fill:#fbbf24,color:#92400e
+    style Output2 fill:#fbbf24,color:#92400e
+    style Output3 fill:#fbbf24,color:#92400e
+    style CM2 fill:#60a5fa,color:#1e40af
+            </div>
+            <p class="diagram-description">
+                <strong>数据流转说明：</strong><br/>
+                <strong>输入层</strong>：用户输入、环境变量配置和内置院校数据<br/>
+                <strong>处理层</strong>：ConversationManager 作为核心处理器，协调 LLMClient（大模型调用）、SearchService（网络搜索）和 CollegeService（院校数据查询）<br/>
+                <strong>输出层</strong>：生成对话响应返回给用户，同时保存对话记录和写入日志
+            </p>
+        </div>
+        
+        <!-- 模块关系图 -->
+        <div class="card">
+            <h2>模块关系图</h2>
+            <div class="mermaid">
+graph LR
+    Main["main.py<br/>主入口"]
+    CM3["conversation_manager.py<br/>对话管理器"]
+    LLM3["llm_client.py<br/>大模型客户端"]
+    CS3["college_service.py<br/>院校服务"]
+    SS3["search_service.py<br/>搜索服务"]
+    Recorder3["recorder.py<br/>记录器"]
+    Prompts3["prompts.py<br/>提示词"]
+    Config3["config.py<br/>配置"]
+    Logging3["logging_config.py<br/>日志配置"]
+    Skills3["skills/<br/>Skill系统"]
+    
+    Main --> CM3
+    Main --> Recorder3
+    
+    CM3 --> LLM3
+    CM3 --> CS3
+    CM3 --> SS3
+    CM3 --> Prompts3
+    CM3 --> Skills3
+    
+    LLM3 --> Config3
+    CS3 --> Config3
+    SS3 --> Config3
+    Recorder3 --> Config3
+    
+    Main --> Logging3
+    CM3 --> Logging3
+    
+    Prompts3 --> Skills3
+    
+    style Main fill:#667eea,color:white
+    style CM3 fill:#764ba2,color:white
+            </div>
+            <p class="diagram-description">
+                <strong>模块关系说明：</strong><br/>
+                <strong>main.py</strong> 作为主入口，协调 <strong>ConversationManager</strong> 和 <strong>Recorder</strong>。<br/>
+                <strong>ConversationManager</strong> 是核心模块，调用 LLMClient、CollegeService、SearchService、Prompts 和 Skill系统。<br/>
+                所有模块都依赖 <strong>Config</strong> 进行配置管理，并使用 <strong>Logging</strong> 记录日志。
+            </p>
+        </div>
+        
+        <div class="footer">
+            SmartAdmit - 基于大模型的高考志愿填报智能助手
+        </div>
+    </div>
+    
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            themeVariables: {
+                primaryColor: '#667eea',
+                primaryTextColor: '#fff',
+                primaryBorderColor: '#667eea',
+                lineColor: '#667eea',
+                secondaryColor: '#764ba2',
+                tertiaryColor: '#f0f0f0'
+            }
+        });
+    </script>
+</body>
+</html>

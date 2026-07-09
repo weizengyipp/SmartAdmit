@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大模型在SmartAdmit中的作用</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #e2e8f0;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-bottom: 50px;
+        }
+        
+        .card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            border-radius: 16px;
+            padding: 35px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .card h2 {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(56, 189, 248, 0.3);
+            color: #38bdf8;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .card h2::before {
+            content: '';
+            width: 14px;
+            height: 14px;
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+        }
+        
+        .card h3 {
+            font-size: 1.2rem;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            color: #f1f5f9;
+        }
+        
+        .mermaid {
+            background: rgba(15, 23, 42, 0.8);
+            border-radius: 10px;
+            padding: 30px;
+            overflow-x: auto;
+            margin: 20px 0;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+        }
+        
+        .description {
+            color: #cbd5e1;
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .description strong {
+            color: #38bdf8;
+        }
+        
+        .role-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .role-card {
+            background: rgba(56, 189, 248, 0.05);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 12px;
+            padding: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .role-card:hover {
+            background: rgba(56, 189, 248, 0.1);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+        
+        .role-card .icon {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .role-card h4 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .role-card p {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            color: #22c55e;
+            font-weight: bold;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        .comparison-table th,
+        .comparison-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+        
+        .comparison-table th {
+            background: rgba(56, 189, 248, 0.1);
+            color: #38bdf8;
+            font-weight: 600;
+        }
+        
+        .comparison-table tr:hover {
+            background: rgba(56, 189, 248, 0.05);
+        }
+        
+        .footer {
+            text-align: center;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(148, 163, 184, 0.1);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(129, 140, 248, 0.1));
+            border-left: 4px solid #38bdf8;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .highlight-box p {
+            color: #f1f5f9;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            .card h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>大模型在 SmartAdmit 中的作用</h1>
+        <p class="subtitle">基于智谱AI GLM-4.5-Air 大模型的高考志愿填报智能助手</p>
+        
+        <!-- 概述 -->
+        <div class="card">
+            <h2>大模型的核心地位</h2>
+            <div class="description">
+                在 SmartAdmit 系统中，<strong>大模型（智谱AI GLM-4.5-Air）</strong>扮演着<strong>核心大脑</strong>的角色，
+                几乎所有关键决策和自然语言处理任务都依赖于大模型的能力。与传统的规则引擎或模板匹配不同，
+                大模型能够理解上下文、进行推理、生成自然对话，为考生提供个性化的志愿填报指导。
+            </div>
+            
+            <div class="highlight-box">
+                <p><strong>大模型不是简单的"问答机器"，而是一个具备辅导能力的智能顾问。</strong>
+                它能够引导考生思考、质疑考生的选择、从职业目标倒推专业和院校选择，真正帮助考生做出明智的决策。</p>
+            </div>
+        </div>
+        
+        <!-- 大模型在系统中的位置 -->
+        <div class="card">
+            <h2>大模型在系统架构中的位置</h2>
+            <div class="mermaid">
+graph TB
+    subgraph 用户层
+        UI["命令行交互界面"]
+    end
+    
+    subgraph 业务逻辑层
+        Main["main.py"]
+        CM["ConversationManager"]
+        Recorder["Recorder"]
+        CS["CollegeService"]
+        SS["SearchService"]
+    end
+    
+    subgraph 核心引擎
+        LLM["🧠 大模型 (GLM-4.5-Air)"]
+    end
+    
+    subgraph 数据层
+        Colleges["colleges.json"]
+        Conversations["对话历史"]
+        Logs["日志"]
+    end
+    
+    UI --> Main
+    Main --> CM
+    Main --> Recorder
+    
+    CM --> LLM
+    CM --> CS
+    CM --> SS
+    
+    SS --> LLM
+    
+    LLM -->|"生成对话响应"| CM
+    LLM -->|"总结搜索结果"| SS
+    
+    CS --> Colleges
+    Recorder --> Conversations
+    
+    style LLM fill:#38bdf8,color:#0f172a,stroke:#38bdf8,stroke-width:3px
+    style LLM stroke-dasharray: 5 5
+            </div>
+            <div class="description">
+                <strong>大模型位于系统的核心引擎层，是整个系统的"大脑"。</strong><br/>
+                - <strong>ConversationManager</strong> 通过 LLMClient 调用大模型生成对话响应<br/>
+                - <strong>SearchService</strong> 通过大模型总结搜索结果<br/>
+                - 大模型不仅负责回答问题，还负责理解上下文、提取信息、推荐院校等核心任务
+            </div>
+        </div>
+        
+        <!-- 大模型的多种角色 -->
+        <div class="card">
+            <h2>大模型的五种核心角色</h2>
+            <div class="role-grid">
+                <div class="role-card">
+                    <div class="icon">💬</div>
+                    <h4>自然对话伙伴</h4>
+                    <p>通过自然语言交互逐步了解考生情况，引导对话流程，提供友好的沟通体验</p>
+                </div>
+                <div class="role-card">
+                    <div class="icon">🎯</div>
+                    <h4>智能信息提取器</h4>
+                    <p>从对话历史中提取考生信息（分数、位次、专业偏好等），生成结构化数据</p>
+                </div>
+                <div class="role-card">
+                    <div class="icon">📚</div>
+                    <p>根据考生信息和院校数据，智能推荐冲刺/稳妥/保底三类院校，提供专业建议</p>
+                    <h4>院校推荐专家</h4>
+                </div>
+                <div class="role-card">
+                    <div class="icon">🔍</div>
+                    <h4>搜索结果总结者</h4>
+                    <p>对联网搜索结果进行智能总结，将原始数据转化为易于理解的自然语言</p>
+                </div>
+                <div class="role-card">
+                    <div class="icon">🎓</div>
+                    <h4>专业辅导顾问</h4>
+                    <p>具备辅导技能，质疑考生选择，从职业目标倒推志愿逻辑，帮助深入思考</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 大模型工作流程 -->
+        <div class="card">
+            <h2>大模型的工作流程</h2>
+            <div class="mermaid">
+flowchart TD
+    A["用户输入"] --> B["构建系统提示词"]
+    
+    subgraph 提示词构建
+        B --> C["Skill系统提示词"]
+        B --> D["考生信息"]
+        B --> E["对话历史"]
+        B --> F["院校数据"]
+        C & D & E & F --> G["完整系统提示词"]
+    end
+    
+    G --> H["调用大模型.chat()"]
+    
+    subgraph 大模型处理
+        H --> I["理解上下文"]
+        I --> J["判断意图"]
+        J --> K{"需要搜索？"}
+        K -->|是| L["生成搜索指令"]
+        K -->|否| M["直接生成响应"]
+        
+        L --> N["联网搜索"]
+        N --> O["大模型总结搜索结果"]
+        O --> P["生成最终响应"]
+        
+        M --> P
+    end
+    
+    P --> Q["提取考生信息"]
+    Q --> R["更新用户信息"]
+    R --> S["返回响应给用户"]
+    
+    style H fill:#38bdf8,color:#0f172a
+    style I fill:#38bdf8,color:#0f172a
+    style J fill:#38bdf8,color:#0f172a
+    style O fill:#38bdf8,color:#0f172a
+    style M fill:#38bdf8,color:#0f172a
+    style P fill:#38bdf8,color:#0f172a
+            </div>
+            <div class="description">
+                <strong>大模型的工作流程分为以下几个阶段：</strong><br/>
+                1. <strong>提示词构建</strong>：将 Skill系统提示词、考生信息、对话历史、院校数据整合成完整的系统提示词<br/>
+                2. <strong>大模型调用</strong>：通过 LLMClient.chat() 调用智谱AI API<br/>
+                3. <strong>意图理解</strong>：大模型理解用户意图，判断是否需要联网搜索<br/>
+                4. <strong>响应生成</strong>：直接生成响应或先搜索再生成响应<br/>
+                5. <strong>信息提取</strong>：从响应中提取考生信息并更新
+            </div>
+        </div>
+        
+        <!-- 大模型能力对比 -->
+        <div class="card">
+            <h2>大模型 vs 传统方法</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>能力维度</th>
+                        <th>大模型方法</th>
+                        <th>传统方法（正则/规则）</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>自然语言理解</strong></td>
+                        <td>理解上下文和语义，支持多种表达方式</td>
+                        <td>只能匹配固定模式，缺乏语义理解</td>
+                    </tr>
+                    <tr>
+                        <td><strong>信息提取</strong></td>
+                        <td>从对话历史中智能提取，支持隐含信息</td>
+                        <td>正则表达式匹配，只能提取显式信息</td>
+                    </tr>
+                    <tr>
+                        <td><strong>院校推荐</strong></td>
+                        <td>综合多维度因素，提供个性化推荐</td>
+                        <td>基于规则匹配，推荐结果机械</td>
+                    </tr>
+                    <tr>
+                        <td><strong>辅导能力</strong></td>
+                        <td>引导思考、质疑选择、倒推逻辑</td>
+                        <td>无辅导能力，只能回答问题</td>
+                    </tr>
+                    <tr>
+                        <td><strong>搜索总结</strong></td>
+                        <td>将原始搜索结果转化为自然语言</td>
+                        <td>直接展示搜索结果，缺乏总结</td>
+                    </tr>
+                    <tr>
+                        <td><strong>扩展性</strong></td>
+                        <td>修改提示词即可新增功能</td>
+                        <td>需要编写新的规则和代码</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- 大模型关键调用点 -->
+        <div class="card">
+            <h2>大模型关键调用点</h2>
+            <div class="mermaid">
+graph LR
+    subgraph conversation_manager.py
+        CM1["generate_response()"]
+        CM2["summarize_search_results()"]
+    end
+    
+    subgraph llm_client.py
+        LLM1["chat()"]
+        LLM2["web_search()"]
+    end
+    
+    subgraph prompts.py
+        P1["build_system_prompt()"]
+        P2["build_summary_prompt()"]
+    end
+    
+    CM1 --> P1
+    P1 --> LLM1
+    
+    CM2 --> P2
+    P2 --> LLM1
+    
+    CM1 -->|"解析搜索指令"| LLM2
+    LLM2 -->|"返回搜索结果"| CM2
+    
+    style CM1 fill:#818cf8,color:white
+    style CM2 fill:#818cf8,color:white
+    style LLM1 fill:#38bdf8,color:#0f172a
+    style LLM2 fill:#38bdf8,color:#0f172a
+            </div>
+            <div class="description">
+                <strong>大模型的关键调用点：</strong><br/>
+                - <strong>generate_response()</strong>：核心调用，生成对话响应<br/>
+                - <strong>summarize_search_results()</strong>：总结联网搜索结果<br/>
+                - <strong>chat()</strong>：LLMClient 的核心方法，调用智谱AI聊天API<br/>
+                - <strong>web_search()</strong>：调用智谱AI搜索API获取最新信息
+            </div>
+        </div>
+        
+        <!-- 大模型配置 -->
+        <div class="card">
+            <h2>大模型配置</h2>
+            <div class="description">
+                系统使用<strong>智谱AI GLM-4.5-Air</strong>模型，配置如下：
+            </div>
+            <ul class="feature-list">
+                <li><strong>模型名称</strong>：glm-4 (可配置)</li>
+                <li><strong>API Base</strong>：https://open.bigmodel.cn/api/paas/v4</li>
+                <li><strong>温度参数</strong>：0.7（控制输出随机性）</li>
+                <li><strong>最大token</strong>：4096（控制响应长度）</li>
+                <li><strong>重试机制</strong>：最多3次，间隔5秒，指数退避</li>
+                <li><strong>支持网络搜索</strong>：通过web_search工具获取最新信息</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            SmartAdmit - 基于大模型的高考志愿填报智能助手 | 核心引擎：智谱AI GLM-4.5-Air
+        </div>
+    </div>
+    
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'dark',
+            themeVariables: {
+                primaryColor: '#38bdf8',
+                primaryTextColor: '#0f172a',
+                primaryBorderColor: '#38bdf8',
+                lineColor: '#64748b',
+                secondaryColor: '#818cf8',
+                tertiaryColor: '#1e293b',
+                backgroundColor: '#0f172a',
+                textColor: '#e2e8f0',
+                edgeLabelBackground: '#1e293b',
+                clusterBkg: '#1e293b',
+                clusterBorder: '#475569'
+            }
+        });
+    </script>
+</body>
+</html>
